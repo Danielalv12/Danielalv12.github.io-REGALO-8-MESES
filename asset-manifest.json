@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Danielalv12.github.io-REGALO-8-MESES/static/css/main.0d2cafb1.css",
+    "main.js": "/Danielalv12.github.io-REGALO-8-MESES/static/js/main.c85e5e2f.js",
+    "static/js/453.240cb9f7.chunk.js": "/Danielalv12.github.io-REGALO-8-MESES/static/js/453.240cb9f7.chunk.js",
+    "index.html": "/Danielalv12.github.io-REGALO-8-MESES/index.html",
+    "main.0d2cafb1.css.map": "/Danielalv12.github.io-REGALO-8-MESES/static/css/main.0d2cafb1.css.map",
+    "main.c85e5e2f.js.map": "/Danielalv12.github.io-REGALO-8-MESES/static/js/main.c85e5e2f.js.map",
+    "453.240cb9f7.chunk.js.map": "/Danielalv12.github.io-REGALO-8-MESES/static/js/453.240cb9f7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0d2cafb1.css",
+    "static/js/main.c85e5e2f.js"
+  ]
+}
